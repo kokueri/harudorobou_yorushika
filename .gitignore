@@ -28,3 +28,8 @@ Thumbs.db
 Assets/**/*.mp3
 Assets/**/*.wav
 Assets/**/*.ogg
+
+# Third-party SDKs (reinstallable)
+Assets/NRSDK/
+Assets/Plugins/
+Assets/TextMesh Pro/
